@@ -1,0 +1,18 @@
+@font-face {
+    font-family: "Paredez Mono";
+    src: url("../fonts/paredez-mono/ParedezMono-Regular.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: dark;
+    --paredez-background: #090909;
+    --paredez-foreground: #e3e3e0;
+    --paredez-muted: #929292;
+    --paredez-dim: #808080;
+    --paredez-surface: #121212;
+    --paredez-border: #303030;
+    --paredez-font: "Paredez Mono", Consolas, monospace;
+}
